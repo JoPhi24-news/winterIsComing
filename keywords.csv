@@ -4,13 +4,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erneuerbare',de,Energiewende,#009933,#00cc44,3,0.1801322147122157
 'Ausbau',de,Energiewende,#009933,#ccffdd,3,0.1701486482303528
 'Gasspeicher',de,Krise,#cc0066,#ffcce6,3,0.1557481501031357
-'Gasknappheit',de,Krise,#cc0066,#ff99cc,1,0.14976871613446666
 'Energiewende',de,Energiewende,#009933,#1aff66,3,0.1473898015498696
 'Inflation',de,Krise,#cc0066,#ff80bf,3,0.1456282681117917
 'Heizkosten',de,Folgen,#ff9900,#ffcc80,3,0.1432382018247533
 'Preisanstieg',de,Folgen,#ff9900,#ffa31a,3,0.1416409142749257
 'Solar',de,Energiequelle,#6666ff,#e6e6ff,3,0.1415497540513327
 'Wasserkraft',de,Energiequelle,#6666ff,#9999ff,2,0.1335201702734012
+'Gasknappheit',de,Krise,#cc0066,#ff99cc,1,0.1277534537142966
 'Ölpreis',de,Krise,#cc0066,#ffe6f2,3,0.1167763669802642
 'Windenergie',de,Energiequelle,#6666ff,#b3b3ff,2,0.1131587300856084
 'Investitionen',de,Energiewende,#009933,#80ffaa,3,0.1066092435905355
