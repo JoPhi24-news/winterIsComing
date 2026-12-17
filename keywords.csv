@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Winter',de,Krise,#cc0066,#ffb3d9,3,0.2541608536843135
 'Erneuerbare',de,Energiewende,#009933,#00cc44,3,0.19748450917205
-'Energiekrise',de,Krise,#cc0066,#ffe6f2,3,0.18660522159002738
+'Energiekrise',de,Krise,#cc0066,#ffe6f2,3,0.1866052215900273
 'Gasknappheit',de,Krise,#cc0066,#ff99cc,2,0.1841904956571521
 'Ausbau',de,Energiewende,#009933,#ccffdd,3,0.1701486482303528
 'Ölpreis',de,Krise,#cc0066,#ffe6f2,3,0.1667994021432408
@@ -19,4 +19,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Energieeffizienz',de,Energiewende,#009933,#004d1a,3,0.0551591956920692
 'Energiearmut',de,Folgen,#ff9900,#ffebcc,1,0.0474754838732852
 'Erdöltransporte',de,Krise,#cc0066,#ffe6f2,1,0.0002680822620622
-'Flüssigerdgastransporte',de,Krise,#cc0066,#ffe6f2,1,2.6494440207902605e-05
+'Flüssigerdgastransporte',de,Krise,#cc0066,#ffe6f2,1,2.2520274176717213e-05
