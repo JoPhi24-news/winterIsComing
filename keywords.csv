@@ -3,8 +3,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Erneuerbare',de,Energiewende,#009933,#00cc44,3,0.19748450917205
 'Energiekrise',de,Krise,#cc0066,#ffe6f2,3,0.1866052215900273
 'Gasknappheit',de,Krise,#cc0066,#ff99cc,2,0.1841904956571521
-'Ölpreis',de,Krise,#cc0066,#ffe6f2,3,0.1667994021432408
 'Ausbau',de,Energiewende,#009933,#ccffdd,3,0.1645165573751102
+'Ölpreis',de,Krise,#cc0066,#ffe6f2,3,0.15921721610746895
 'Gasspeicher',de,Krise,#cc0066,#ffcce6,3,0.1557481501031357
 'Energiewende',de,Energiewende,#009933,#1aff66,3,0.1473898015498696
 'Inflation',de,Krise,#cc0066,#ff80bf,3,0.1456282681117917
@@ -15,7 +15,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Windenergie',de,Energiequelle,#6666ff,#b3b3ff,3,0.1335773896636762
 'Photovoltaik',de,Energiequelle,#6666ff,#ccccff,3,0.1306039463096188
 'Investitionen',de,Energiewende,#009933,#80ffaa,3,0.1066092435905355
-'Energiearmut',de,Folgen,#ff9900,#ffebcc,1,0.10568998057800671
+'Energiearmut',de,Folgen,#ff9900,#ffebcc,1,0.1056899805780067
 'Heizen',de,Folgen,#ff9900,#ffad33,3,0.0923367760453856
 'Energieeffizienz',de,Energiewende,#009933,#004d1a,3,0.0551591956920692
 'Erdöltransporte',de,Krise,#cc0066,#ffe6f2,1,0.0002680822620622
