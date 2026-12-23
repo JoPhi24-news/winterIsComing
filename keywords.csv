@@ -10,11 +10,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Photovoltaik',de,Energiequelle,#6666ff,#ccccff,3,0.145445091731597
 'Preisanstieg',de,Folgen,#ff9900,#ffa31a,3,0.1416409142749257
 'Solar',de,Energiequelle,#6666ff,#e6e6ff,3,0.1415497540513327
+'Wasserkraft',de,Energiequelle,#6666ff,#9999ff,2,0.13709077040610892
 'Heizkosten',de,Folgen,#ff9900,#ffcc80,3,0.1358818943822645
 'Energiewende',de,Energiewende,#009933,#1aff66,3,0.1347790409948085
 'Windenergie',de,Energiequelle,#6666ff,#b3b3ff,3,0.1289806677525863
 'Investitionen',de,Energiewende,#009933,#80ffaa,3,0.1228755793246824
-'Wasserkraft',de,Energiequelle,#6666ff,#9999ff,2,0.1215763710660105
 'Heizen',de,Folgen,#ff9900,#ffad33,3,0.0923367760453856
 'Energiearmut',de,Folgen,#ff9900,#ffebcc,1,0.0908866034913057
 'Energieeffizienz',de,Energiewende,#009933,#004d1a,3,0.0551591956920692
