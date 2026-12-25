@@ -3,9 +3,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gasspeicher',de,Krise,#cc0066,#ffcce6,3,0.246101592770944
 'Erneuerbare',de,Energiewende,#009933,#00cc44,3,0.2152168277962424
 'Gasknappheit',de,Krise,#cc0066,#ff99cc,2,0.1841904956571521
-'Energiekrise',de,Krise,#cc0066,#ffe6f2,3,0.1684301167099058
 'Ausbau',de,Energiewende,#009933,#ccffdd,3,0.1645165573751102
 'Ölpreis',de,Krise,#cc0066,#ffe6f2,3,0.1592172161074689
+'Energiekrise',de,Krise,#cc0066,#ffe6f2,3,0.15328552102160176
 'Inflation',de,Krise,#cc0066,#ff80bf,3,0.1456282681117917
 'Photovoltaik',de,Energiequelle,#6666ff,#ccccff,3,0.145445091731597
 'Preisanstieg',de,Folgen,#ff9900,#ffa31a,3,0.1416409142749257
