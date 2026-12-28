@@ -1,12 +1,12 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Winter',de,Krise,#cc0066,#ffb3d9,3,0.29674329290795887
+'Winter',de,Krise,#cc0066,#ffb3d9,3,0.2967432929079588
 'Gasspeicher',de,Krise,#cc0066,#ffcce6,3,0.2410159316330802
 'Erneuerbare',de,Energiewende,#009933,#00cc44,3,0.2152168277962424
 'Energiewende',de,Energiewende,#009933,#1aff66,3,0.1903201648455872
-'Gasknappheit',de,Krise,#cc0066,#ff99cc,2,0.1824620113085792
 'Solar',de,Energiequelle,#6666ff,#e6e6ff,3,0.1673779438007756
 'Ausbau',de,Energiewende,#009933,#ccffdd,3,0.1645165573751102
 'Ölpreis',de,Krise,#cc0066,#ffe6f2,3,0.1592172161074689
+'Gasknappheit',de,Krise,#cc0066,#ff99cc,1,0.15509279961229233
 'Inflation',de,Krise,#cc0066,#ff80bf,3,0.1543745451677502
 'Energiekrise',de,Krise,#cc0066,#ffe6f2,3,0.1526444178683614
 'Photovoltaik',de,Energiequelle,#6666ff,#ccccff,3,0.145445091731597
