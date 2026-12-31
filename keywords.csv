@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Gasspeicher',de,Krise,#cc0066,#ffcce6,3,0.25661534188811813
+'Gasspeicher',de,Krise,#cc0066,#ffcce6,3,0.2566153418881181
 'Winter',de,Krise,#cc0066,#ffb3d9,3,0.2352251789669093
 'Erneuerbare',de,Energiewende,#009933,#00cc44,3,0.2152168277962424
 'Energiewende',de,Energiewende,#009933,#1aff66,3,0.1903201648455872
@@ -16,7 +16,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Preisanstieg',de,Folgen,#ff9900,#ffa31a,3,0.1233975971336868
 'Investitionen',de,Energiewende,#009933,#80ffaa,3,0.1228755793246824
 'Heizen',de,Folgen,#ff9900,#ffad33,3,0.0880490124957206
-'Energiearmut',de,Folgen,#ff9900,#ffebcc,1,0.0778536879676098
+'Energiearmut',de,Folgen,#ff9900,#ffebcc,1,0.06677570977246834
 'Energieeffizienz',de,Energiewende,#009933,#004d1a,3,0.0551591956920692
 'Erdöltransporte',de,Krise,#cc0066,#ffe6f2,1,0.0002278699227528
 'Flüssigerdgastransporte',de,Krise,#cc0066,#ffe6f2,1,9.99236529116599e-06
